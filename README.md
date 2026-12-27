@@ -1,5 +1,7 @@
 # Online Shopping Cart
 
+![Online Shopping Cart built with React, Spring Boot and MySQL by Siddhesh Bhujbal](docs/images/shopping-cart-preview.jpg)
+
 A full-stack store built with **React, Spring Boot and MySQL**. Customers browse 52 sample products, manage a cart and place orders. Administrators manage inventory, categories, accounts and order status.
 
 I originally built the store with JSP, Servlets and JDBC. I moved the interface to React and exposed the shopping workflows through Spring Boot REST APIs.
