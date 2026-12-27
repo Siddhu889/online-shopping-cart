@@ -1,0 +1,44 @@
+.view-login,
+.view-login * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.view-login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.view-login .login {
+  width: 350px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+}
+.view-login .login h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+.view-login .login label {
+  display: block;
+  margin-bottom: 5px;
+}
+.view-login .login input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+.view-login .login button {
+  width: 100px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: block;
+  margin: auto;
+}
+.view-login .login p {
+  text-align: center;
+  margin-top: 15px;
+}

@@ -1,0 +1,171 @@
+.view-cart {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eaf2f8;
+  color: #222;
+}
+.view-cart .header {
+  background-color: #15385d;
+  color: white;
+
+  padding: 20px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.view-cart .header h1 {
+  margin: 0;
+}
+.view-cart .header nav a {
+  color: white;
+  text-decoration: none;
+
+  margin-left: 25px;
+
+  font-size: 16px;
+}
+.view-cart .cart-title {
+  text-align: center;
+
+  margin: 30px 0;
+
+  font-size: 32px;
+}
+.view-cart .cart-container {
+  width: 90%;
+
+  max-width: 1100px;
+
+  margin: auto;
+
+  display: flex;
+
+  gap: 30px;
+
+  align-items: flex-start;
+}
+.view-cart .cart-items {
+  flex: 1;
+}
+.view-cart .cart-item {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+}
+.view-cart .cart-item img {
+  width: 150px;
+
+  height: 150px;
+
+  object-fit: contain;
+}
+.view-cart .cart-product-info {
+  flex: 1;
+}
+.view-cart .cart-product-info h2 {
+  margin-top: 0;
+  font-size: 22px;
+}
+.view-cart .cart-product-info p {
+  font-size: 18px;
+}
+.view-cart .quantity-input {
+  width: 60px;
+  padding: 8px;
+  font-size: 16px;
+}
+.view-cart .remove-button {
+  padding: 10px 15px;
+  background-color: #1f3c5b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+.view-cart .remove-button:hover {
+  background-color: #163047;
+}
+.view-cart .cart-product-total {
+  font-size: 20px;
+
+  font-weight: bold;
+
+  min-width: 100px;
+
+  text-align: right;
+}
+.view-cart .cart-summary {
+  width: 280px;
+
+  background-color: white;
+
+  border: 1px solid #ddd;
+
+  border-radius: 8px;
+
+  padding: 25px;
+}
+.view-cart .cart-summary h2 {
+  margin-top: 0;
+
+  font-size: 24px;
+}
+.view-cart .cart-summary p {
+  font-size: 18px;
+
+  margin: 15px 0;
+}
+.view-cart .continue-button,
+.view-cart .checkout-button {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  margin-top: 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 19px;
+  font-weight: bold;
+}
+.view-cart .continue-button {
+  background-color: #ffd814;
+  color: #111111;
+}
+.view-cart .checkout-button {
+  background-color: #ffd814;
+  color: #111111;
+}
+.view-cart .empty-cart {
+  background-color: white;
+  padding: 50px;
+  text-align: center;
+  border: 1px solid #ddd;
+
+  border-radius: 8px;
+}
+.view-cart .empty-cart h2 {
+  font-size: 26px;
+}
+.view-cart .empty-cart p {
+  font-size: 18px;
+}
+.view-cart .footer p {
+  color: white;
+}
+.view-cart .footer {
+  background-color: #1f3c5b;
+  width: 100%;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

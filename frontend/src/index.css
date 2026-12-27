@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* ======================================
+   COMMON SUCCESS AND ERROR NOTIFICATIONS
+   ====================================== */
+
+.shop-notice {
+
+    position: fixed;
+
+    bottom: 20px;
+
+    right: 20px;
+
+    z-index: 1000;
+
+    max-width: min(390px, calc(100vw - 40px));
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 12px 16px;
+
+    border-radius: 8px;
+
+    color: white;
+
+    background-color: #17603b;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+
+}
+
+/* Success Notification */
+
+.shop-notice.success {
+
+    background-color: #17603b;
+
+    color: white;
+
+}
+
+/* Error Notification */
+
+.shop-notice.error {
+
+    background-color: #a62626;
+
+    color: white;
+
+}
+
+/* Close Button */
+
+.shop-notice button {
+
+    background: transparent;
+
+    color: white;
+
+    border: none;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    padding: 0;
+
+    margin: 0;
+
+    line-height: 1;
+
+}
+
+/* Close Button Hover */
+
+.shop-notice button:hover {
+
+    opacity: 0.8;
+
+}

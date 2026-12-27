@@ -1,0 +1,45 @@
+.view-option,
+.view-option * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.view-option {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(228, 235, 242);
+}
+.view-option .option {
+  width: 350px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+  background-color: white;
+}
+.view-option .option h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+.view-option .option p {
+  text-align: center;
+  margin-bottom: 25px;
+}
+.view-option .option a {
+  text-decoration: none;
+}
+.view-option .choice {
+  text-align: center;
+  color: black;
+  background: #eee;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: block;
+  margin: 10px 0;
+  font-size: 16px;
+}

@@ -1,0 +1,44 @@
+.view-register,
+.view-register * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.view-register {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.view-register .register {
+  width: 400px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+}
+.view-register .register h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+.view-register .register label {
+  display: block;
+  margin-bottom: 5px;
+}
+.view-register .register input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+.view-register .register button {
+  width: 100px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: block;
+  margin: auto;
+}
+.view-register .register p {
+  text-align: center;
+  margin-top: 15px;
+}
